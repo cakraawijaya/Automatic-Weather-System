@@ -215,7 +215,7 @@ Sistem pemantauan cuaca secara real-time — memantau ketinggian air sungai, suh
 
 <br><br>
 
-## Konfigurasi Node-RED
+## Pengaturan Node-RED
 1. Buka ``` Command Prompt (CMD) ```, lalu masukkan perintah berikut untuk menginstal Node-RED :
 
    <table><tr><td width="810">
